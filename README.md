@@ -50,7 +50,7 @@ and is replaced by `$SE_ROOT` when a campaign is created.
 
 ## Citation
 
-If you find our solvers or code useful in your research, please consider citing our work:
+If you find our solvers or code useful in your research, you can cite our work as follows:
 
 ```bibtex
 @misc{zhang2026epiccoevolvingfrontiersolvers,
