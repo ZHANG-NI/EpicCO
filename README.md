@@ -47,3 +47,19 @@ and is replaced by `$SE_ROOT` when a campaign is created.
    The header of `cluster/arm.sbatch` lists the options. Every evaluation, accepted version and migration is
    recorded in `camp/<name>/priv/ledger.jsonl`, the accepted versions in `camp/<name>/priv/versions/`.
 5. Final test: `python3 framework/final_eval.py <spec.json>` (format in the file's header), then `framework/final_tables.py`.
+
+## Citation
+
+If you find our solvers or code useful in your research, please consider citing our work:
+
+```bibtex
+@misc{zhang2026epiccoevolvingfrontiersolvers,
+    title={EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents},
+    author={Ni Zhang and Kuan Xu and Zhiguang Cao},
+    year={2026},
+    eprint={2612.02477},
+    archivePrefix={arXiv},
+    primaryClass={cs.NE},
+    url={https://arxiv.org/abs/2612.02477}
+}
+```
